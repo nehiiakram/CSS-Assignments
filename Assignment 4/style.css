@@ -1,0 +1,77 @@
+* {
+
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+h1 {
+    color: teal;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+h1::before {
+  content: "🌟 ";
+}
+
+h1::after {
+  content: " 🔥";
+}
+
+td:nth-child(4)::before {
+  content: "⏰ ";
+  font-weight: bold;
+  color: #ffffff;
+}
+
+td:nth-child(5)::before {
+  content: "📺 ";
+  font-weight: bold;
+  color: #fff;
+}
+
+td:nth-child(3)::before {
+  content: "📅 ";
+  font-weight: bold;
+  color: #fff;
+}
+
+td:nth-child(2)::before {
+  content: "🎭 ";
+  font-weight: bold;
+  color: #fff;
+}
+
+
+table {
+    border: 2px solid rgb(209, 117, 117);
+    height: 300px;
+    width: 50%;
+    border-radius: 2px;
+    margin: 20px;
+    padding: 1px;
+    text-align: center;
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    transform: scale(0.8);
+     transform-origin: top left;
+
+}
+
+
+td:hover {
+    transform: scale(1.6);
+    transition: 2s;
+    cursor:grab;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(135, 45, 156, 1) 71%, rgba(148, 187, 233, 1) 100%);
+}
+
+th:hover {
+    transform: scale(1.6);
+    transition: 2s;
+    cursor: grab;
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(135, 45, 156, 1) 71%, rgba(148, 187, 233, 1) 100%);
+}

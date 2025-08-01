@@ -1,0 +1,159 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* body {
+    background-color: teal;
+} */
+
+.img {
+    width: 100px;
+    position: absolute;
+    top: 2px;
+    left: 0px;
+    height:30px ;
+}
+
+/* .logo {
+    padding-left: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+} */
+
+ header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: flex;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bold;
+  justify-content: space-between;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.navbar a {
+    color:white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.sidebar {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 200px;
+    background-color: #f4f4f4;
+    height: 100%;
+    padding: 20px;
+}
+
+.sidebar ul li {
+  list-style: none;
+  margin: 10px 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* Main Content */
+.content {
+  margin-left: 220px;
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* .card {
+  background-color: #eee;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+} */
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%; /* full width of the card */
+  height: 150px; /* adjust as needed */
+  object-fit: cover; /* image nicely cropped to fit */
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.top-btn {
+  position: fixed;
+  right: 10px;
+  bottom: 50px;
+  background-color: #008080;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  width: 70px ;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.footer {
+  width: 100;
+  background-color: #3f3838b4;
+  color: #fff;
+  display: flex;
+  /* justify-content: space-between; */
+  padding:  40px;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+  margin-left: 220px;
+  margin-right: 220;
+  height: 200px;
+}
+
+.footer-section {
+  flex: 1;
+  margin: 10px;
+  min-width: 200px;
+}
+
+.footer h3,
+.footer h4 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer ul li a:hover {
+  text-decoration: underline;
+}

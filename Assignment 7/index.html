@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- Navbar -->
+<div class="navbar">
+  <!-- Logo Centered on Mobile -->
+  <div class="logo">
+    <img src="./assests/logo.PNG" alt="Logo" />
+  </div>
+
+  <!-- Hamburger for Mobile -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <!-- Navigation + Buttons -->
+  <div class="nav-right" id="mobileMenu">
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Publication</a>
+    </div>
+    <div class="buttons">
+      <button class="btn-outline">Order Online</button>
+      <button class="btn-red">Franchise</button>
+    </div>
+  </div>
+</div>
+
+  <div class="Banner">
+    <img src="./assests/img.webp" alt="">
+  </div>
+       <h2>Welcome to
+        Salt'n Pepper
+        <br>
+      Restaurants! Our Brands
+     </h2>
+    <p>Please click our brands below for further information, reservations or to order online!</p>
+
+    <div class="box-wrapper">
+  <div class="box-group">
+    <div class="logo-box">
+      <h1 class="Restaurant">Salt<span class="n-red">'</span>n Pepper</h1>
+      <p class="brand-type1">Restaurant</p>
+    </div>
+    <button class="order-btn">Order Now</button>
+  </div>
+
+  <div class="box-group">
+    <div class="logo-box">
+      <h1 class="Express">Salt <span class="n-red">'</span>n Pepper</h1>
+      <p class="brand-type2">Express</p>
+    </div>
+    <button class="order-btn">Order Now</button>
+  </div>
+
+  <div class="box-group">
+    <div class="logo-box">
+      <h1 class="Village">Salt <span class="n-red">'</span>n Pepper</h1>
+      <p class="brand-type3">Village</p>
+    </div>
+    <button class="order-btn">Reserve a Table</button>
+  </div>
+
+  <div class="box-group">
+    <div class="logo-box">
+      <h1 class="Restaurant2">Salt <span class="n-red">'</span>n Pepper</h1>
+      <p class="brand-type4">Restaurant <span class="Signature">Signature</span></p>
+    </div>
+    <button class="order-btn">Order Now</button>
+  </div>
+</div>
+    <h1>Salt'n Pepper</h1>
+<h2>Restaurant Franchises</h2>
+<p>
+  Each of our franchises are individually managed. For further details, kindly contact them directly.
+</p>
+
+<section class="franchise-section">
+
+  <!-- 1. Islamabad (Left Text, Right Image) -->
+  <div class="franchise-block">
+    <div class="franchise-content text-left">
+      <p class="city">ISLAMABAD</p>
+      <p class="title">Salt'n Pepper Restaurant</p>
+      <p class="details">
+        📍 Plot# 55, Shabbir Plaza, Blue Area, F-6, Islamabad<br>
+        📞 Ph: 051-2604904-6
+      </p>
+      <button class="direction-btn">Get Directions 🡺</button>
+    </div>
+    <div class="franchise-img-wrap">
+      <img class="franchise-img" src="./assests/islamabad.webp" alt="Islamabad">
+    </div>
+  </div>
+
+  <!-- 2. Faisalabad (Left Image, Right Text - Fixed) -->
+  <div class="franchise-block">
+    <div class="franchise-img-wrap">
+      <img class="franchise-img" src="./assests/Faislabad.webp" alt="Faisalabad">
+    </div>
+    <div class="franchise-content text-left">
+      <p class="city">FAISALABAD</p>
+      <p class="title">Salt'n Pepper Restaurant</p>
+      <p class="details">
+        📍 4-Kohinoor City, Faisalabad<br>
+        📞 Ph: 041-8711404
+      </p>
+      <button class="direction-btn">Get Directions 🡺</button>
+    </div>
+  </div>
+
+  <!-- 3. Bahawalpur (Left Text, Right Image) -->
+  <div class="franchise-block">
+    <div class="franchise-content text-left">
+      <p class="city">BAHAWALPUR</p>
+      <p class="title">Salt'n Pepper Restaurant</p>
+      <p class="details">
+        📍 D.C Chowk, Opp. Commissioner House, Bahawalpur<br>
+        📞 Ph: 062-2740271-2
+      </p>
+      <button class="direction-btn">Get Directions 🡺</button>
+    </div>
+    <div class="franchise-img-wrap">
+      <img class="franchise-img" src="./assests/bahawalpur.webp" alt="Bahawalpur">
+    </div>
+  </div>
+</section>
+
+<!-- HEADING SECTION -->
+<section class="franchise-heading">
+  <h1>Salt'n Pepper</h1>
+  <h2>Express Franchises</h2>
+</section>
+
+       <div class="cards-wrapper">
+
+    <!-- 1 -->
+    <div class="card">
+      <img src="./assests/sargoda.webp" alt="Sargodha">
+      <div class="card-content">
+        <p class="city">S A R G O D H A</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍 Opposite Sargodha Arts Council Babar Road<br>📞 Ph: 048-3725500</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+      <img src="./assests/jehlum.webp" alt="Jhelum">
+      <div class="card-content">
+        <p class="city">J H E L U M</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍 Opposite Dancing Fountain, Citi Housing<br>📞 Ph: 0307-7675555</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+      <img src="./assests/faisal town.webp" alt="Faisal Town">
+      <div class="card-content">
+        <p class="city">F A I S A L &nbsp; T O W N</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  34-C Abul Hassan Isfahani Rd, Faisal Town,Lahore<br>📞 Ph: 042-111-100-678</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+      <img src="./assests/dha.webp" alt="DHA">
+      <div class="card-content">
+        <p class="city">D H A</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  93-Y Phase III, DHA,Lahore<br>📞 Ph: 042-111-100-678</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+      <img src="./assests/bahria town.webp" alt="Bahria Town">
+      <div class="card-content">
+        <p class="city">B A H R I A &nbsp; T O W N</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  Arwa Heights Building 19 Nishtar Block, Sector E, Bahria Town Lahore<br>
+          📞Ph: 042-111-100-678</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+      <img src="./assests/gujar khan.webp" alt="Gujar Khan">
+      <div class="card-content">
+        <p class="city">G U J A R &nbsp; K H A N</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  New Metro City Gujar Khan<br>📞 Ph: 0321-1114965</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+      <img src="./assests/lahore.webp" alt="Lahore">
+      <div class="card-content">
+        <p class="city">L A H O R E</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  Shop no.5, Arcade Block, Fortress Stadium, Lahore
+          📞 Ph: 042-366-23-100</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+      <img src="./assests/gujrat.webp" alt="Gujrat">
+      <div class="card-content">
+        <p class="city">G U J R A T</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  Service Mor, Gujrat<br>📞 Ph: 0311-1124600</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+      <img src="./assests/sahiwal.webp" alt="Sahiwal">
+      <div class="card-content">
+        <p class="city">S A H I W A L</p>
+        <h4>Salt'n Pepper Express</h4>
+        <p class="info">📍  Opposite Main Gate Police Line, Sahiwal<br>
+          📞 Ph: 040-4515485</p>
+        <button>Get Directions 🡺</button>
+      </div>
+    </div>
+  </div>
+         <h1>Salt'n Pepper</h1>
+        <h2>Village Franchise</h2>
+
+<section class="village-franchise">
+  <div class="container">
+    <img class="gujra" src="./assests/gujranwala.webp" alt="Gujranwala">
+    <div class="text-content">
+      <p class="para4">G U J R A N W A L A</p>
+      <p class="para5">Salt'n Pepper Village</p>
+      <p class="para6">
+        📍 Adjacent to Rida Marquees /DHA Main Gate, GT Road Gujranwala Cantt<br> 
+        📞  Ph: 055-3884500 l ,055-3880400
+      </p>
+      <div class="button2">
+        <button class="direction5">Get Directions 🡺</button>
+      </div>
+    </div>
+  </div>
+
+  <h1>Salt'n Pepper</h1>
+  <h2>Restaurant Franchises</h2>
+
+  <!-- Grid Boxes -->
+  <div class="box-wrapper">
+    <div class="box-container2">
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Burewala</p>     
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Express <br>Blue World City <br>Rawalpindi</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Express <br>Al-Jalil Garden <br>Sharqpur</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Express <br>Al-Jalil Garden <br>Sadhoke</p>     
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Express <br>Al-Jalil Garden <br> Sheikhupura</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Okara</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-location-dot location"></i>
+        <p class="design1">Opening Soon</p>
+        <h4>Salt'n Pepper</h4>
+        <p class="design2">Okara</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Feed Section -->
+  <h2 class="next-step">Social Feed</h2>
+  <div class="images">
+    <img class="social-img" src="./assests/image-1.jpg" alt="Kabab">
+    <img class="social-img" src="./assests/image-2.jpg" alt="50%">
+    <img class="social-img" src="./assests/videoframe.png" alt="video">
+    <img class="social-img" src="./assests/image-3.jpg" alt="roll">
+    <img class="social-img" src="./assests/image-4.jpg" alt="Handi">
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <img src="./assests/logo.PNG" alt="Logo" class="logo" />
+      <p>The Salt’n Pepper Restaurants are an example of gracious dining, outstanding service, and extraordinary cuisine. From family occasions to business dinners, unforgettable memories are made here.</p>
+      <div class="footer-links">
+        <a href="#">Terms & conditions</a>
+        <a href="#">Privacy policy</a>
+      </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Site Links</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./About us.html">About Us</a></li>
+        <li><a href="#">Publications</a></li>
+        <li><a href="#">Get a Franchise</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <p><strong>Head Office Address</strong></p>
+      <p>Foodconsults (Pvt) Ltd</p>
+      <p>23-Usman Block, New Garden Town, Lahore, Pakistan</p>
+
+      <p><strong>Head Office Numbers</strong> <br>
+      <a href="#">+92 42 358 509 31</a><br>
+      <a href="#">+92 42 358 509 30</a></p>
+
+      <p><strong>Email Address</strong></p>
+      <p>snpfood@brain.net.pk</p>
+
+      <p><strong>Free Delivery Number</strong> <br>
+      <a href="#">+92 42 111 100 678</a></p>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/"><img src="./assests/icon1.PNG" alt="Facebook"></a>
+        <a href="https://www.instagram.com/"><img src="./assests/icon2.PNG" alt="Instagram"></a>
+        <a href="https://twitter.com/"><img src="./assests/icon3.PNG" alt="Twitter"></a>
+      </div>
+      <div class="app-buttons">
+        <a href="https://apps.apple.com/"><img src="./assests/logo2.PNG" alt="App Store"></a>
+        <a href="https://play.google.com/"><img src="./assests/logo3.PNG" alt="Google Play"></a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+</body>
+</html>
